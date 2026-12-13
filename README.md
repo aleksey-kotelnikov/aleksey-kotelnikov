@@ -1,5 +1,6 @@
-<h1 align="center">👋 Привет, я Алексей Котельников</h1>
-<h3 align="center">🐍 Python Developer &nbsp;|&nbsp; 🧪 QA Automation Engineer</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Алексей%20Котельников&fontSize=70&fontAlignY=35&animation=fadeIn&desc=Python%20Developer%20%7C%20QA%20Automation&descAlignY=55&descSize=20" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=3776AB&center=true&vCenter=true&width=500&lines=Python+Developer;QA+Automation+Engineer;Pytest+%7C+Selenium+%7C+API+Testing;Always+learning+something+new" alt="Typing SVG" />
@@ -15,6 +16,14 @@
   <a href="https://github.com/aleksey-kotelnikov">
     <img src="https://img.shields.io/badge/GitHub-aleksey--kotelnikov-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+</p>
+
+---
+
+## 💻 Терминал
+
+<p align="center">
+  <img src="https://neofetch-profile.vercel.app/api?username=aleksey-kotelnikov&theme=github-dark" />
 </p>
 
 ---
