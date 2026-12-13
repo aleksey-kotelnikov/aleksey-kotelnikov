@@ -1,8 +1,20 @@
-<h1 align="center"> Привет, я Алексей Котельников</h1>
+<h1 align="center">👋 Привет, я Алексей Котельников</h1>
 <h3 align="center">🐍 Python Developer &nbsp;|&nbsp; 🧪 QA Automation Engineer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=3776AB&center=true&vCenter=true&width=500&lines=Python+Developer;QA+Automation+Engineer;Pytest+%7C+Selenium+%7C+API+Testing;Always+learning+something+new" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="mailto:kotelnikov163@yandex.ru">
+    <img src="https://img.shields.io/badge/Email-kotelnikov163@yandex.ru-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://t.me/ee163">
+    <img src="https://img.shields.io/badge/Telegram-@ee163-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="https://github.com/aleksey-kotelnikov">
+    <img src="https://img.shields.io/badge/GitHub-aleksey--kotelnikov-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 ---
@@ -39,12 +51,24 @@
 ## 📊 Статистика GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlexeyKotelnikov&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexeyKotelnikov&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=aleksey-kotelnikov&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aleksey-kotelnikov&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlexeyKotelnikov&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aleksey-kotelnikov&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aleksey-kotelnikov&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+## 🐍 Мои коммиты съедает змейка
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/aleksey-kotelnikov/aleksey-kotelnikov/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
 ---
@@ -53,15 +77,8 @@
 
 <p align="left">
   <a href="mailto:kotelnikov163@yandex.ru">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-kotelnikov163@yandex.ru-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://t.me/ee163">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+    <img src="https://img.shields.io/badge/Telegram-@ee163-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
-</p>
-
----
-
-<p align="center">
-  <i>💡 «Код без тестов — это баг, который ещё не проявился»</i>
-</p>
