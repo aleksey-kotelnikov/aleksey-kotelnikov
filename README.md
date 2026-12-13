@@ -74,14 +74,6 @@
 
 ---
 
-## 🦉 Мой питомец
-
-<p align="center">
-  <img src="https://coolreadme.xyz/api/owl-card?user=aleksey-kotelnikov" />
-</p>
-
----
-
 ## 📫 Связаться со мной
 
 <p align="left">
