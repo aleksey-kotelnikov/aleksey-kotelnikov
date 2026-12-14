@@ -34,6 +34,8 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
@@ -83,3 +85,7 @@
   <a href="https://t.me/ee163">
     <img src="https://img.shields.io/badge/Telegram-@ee163-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
+  <a href="https://github.com/aleksey-kotelnikov">
+    <img src="https://img.shields.io/badge/GitHub-aleksey--kotelnikov-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
